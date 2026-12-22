@@ -8,7 +8,9 @@ Personal academic website of Katrina Geddes, published with consent.
   `_layouts/` and `_includes/` after [chrismorten.com](https://chrismorten.com/):
   pale-pink background, Helvetica, bold name top-left, small links top-right,
   section menu on the left, blue italic title links.
-- **Preview address:** https://barbermicro.github.io/katrinageddes.com/
+- **Preview address:** https://barbermicro.com/katrinageddes.com/
+  (barbermicro.github.io/katrinageddes.com redirects there, because the
+  barbermicro user site uses the barbermicro.com domain)
 - **Final address:** https://katrinageddes.com once the domain is moved (see
   "Connecting katrinageddes.com" below).
 
