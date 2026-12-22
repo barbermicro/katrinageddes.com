@@ -1,0 +1,10 @@
+{%- comment -%}
+  One publication entry, formatted like the lists on chrismorten.com:
+  Author, <italic linked title>, citation.
+  `title` and `citation` accept simple Markdown, e.g. *Eli Lilly v. Canada*
+  for a case name (shown upright inside the italic title).
+{%- endcomment -%}
+{%- assign pub = include.pub -%}
+{%- assign title = pub.title | markdownify | remove: "<p>" | remove: "</p>" | strip -%}
+{%- assign citation = pub.citation | markdownify | remove: "<p>" | remove: "</p>" | strip -%}
+<li class="pub">{{ pub.authors | default: site.author | escape }}, {% if pub.url %}<a class="pub-title" href="{{ pub.url | escape }}">{{ title }}</a>{% else %}<span class="pub-title">{{ title }}</span>{% endif %}, {{ citation }}.</li>

@@ -1,0 +1,14 @@
+---
+layout: default
+title: CV
+permalink: /cv/
+---
+{%- assign cv = "/assets/Katrina-Geddes-CV.pdf" | relative_url -%}
+
+<h1 class="visually-hidden">Curriculum Vitae</h1>
+
+<p><a href="{{ cv }}">Download CV (PDF)</a></p>
+
+<object class="cv-embed" data="{{ cv }}" type="application/pdf" aria-label="Katrina Geddes, Curriculum Vitae">
+  <p>Your browser can’t show the PDF here. <a href="{{ cv }}">Open the CV</a> instead.</p>
+</object>

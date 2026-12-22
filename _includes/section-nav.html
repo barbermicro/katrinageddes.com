@@ -1,0 +1,7 @@
+<nav class="section-nav" aria-label="Sections">
+  <ul>
+    {%- for item in site.section_nav %}
+    <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="current" aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>
+    {%- endfor %}
+  </ul>
+</nav>

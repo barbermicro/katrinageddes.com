@@ -1,0 +1,67 @@
+# ---------------------------------------------------------------------------
+# katrinageddes.com: personal academic website of Katrina Geddes
+#
+# Built with Jekyll on GitHub Pages using the supported "minima" theme,
+# restyled (assets/main.scss plus a few small layout overrides) after
+# chrismorten.com: pale-pink background, Helvetica, bold name top-left,
+# small links top-right, section menu on the left, blue italic title links.
+#
+# Everyday edits:
+#   _data/publications.yml           the publication list
+#   index.md, biography.md,
+#   works-in-progress.md             page text
+#   assets/Katrina-Geddes-CV.pdf     the CV linked from /cv/
+# ---------------------------------------------------------------------------
+
+title: Katrina Geddes
+tagline: Assistant Professor, The Ohio State University Moritz College of Law
+author: Katrina Geddes
+description: >-
+  Katrina Geddes is an Assistant Professor at The Ohio State University Moritz
+  College of Law. Her research focuses on technology law, intellectual
+  property, and information capitalism.
+lang: en
+locale: en_US
+
+# Canonical address. GitHub Pages fills in `baseurl` on its own
+# (/katrinageddes.com while the site lives at barbermicro.github.io, empty
+# once the custom domain is attached), so baseurl is deliberately not set.
+url: "https://katrinageddes.com"
+
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Left-hand section menu (the "Legal Work / Writing on Law & Policy / ..."
+# column on chrismorten.com), in display order.
+section_nav:
+  - title: Biography
+    url: /biography/
+  - title: Publications
+    url: /publications/
+  - title: Works in Progress
+    url: /works-in-progress/
+  - title: CV
+    url: /cv/
+
+# Small links at the top right (the "Info  Twitter  envelope" row on
+# chrismorten.com).
+top_links:
+  - title: Ohio State
+    url: https://moritzlaw.osu.edu/katrina-geddes
+  - title: SSRN
+    url: https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2455166
+
+# Shown as an envelope icon at the top right. Delete this line to hide it.
+email: geddes.26@osu.edu
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .bundle/

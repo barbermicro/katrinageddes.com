@@ -1,0 +1,112 @@
+# Publications shown on /publications/, grouped into sections.
+# Sections and entries appear in the order written here (newest first).
+#
+#   heading:  section title (a colon is added on the page)
+#   hidden:   true keeps a whole section off the site
+#   authors:  optional; defaults to "Katrina Geddes"
+#   title:    shown in italics, linked when `url` is set. Simple Markdown is
+#             allowed, e.g. *Eli Lilly v. Canada* shows a case name upright.
+#   url:      optional link (journal page, SSRN page or PDF)
+#   citation: everything after the title, exactly as it should read
+#
+# To add a paper: copy an entry, edit it, keep the two-space indentation.
+
+- heading: Law review articles
+  items:
+    - title: "The Inconsentability of Deepfakes"
+      url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7119061"
+      citation: "Harv. J. L. & Tech. (2027) (forthcoming)"
+
+    - title: "Propertizing AI"
+      citation: "Geo. Wash. J.L. & Tech. (2027) (forthcoming)"
+
+    - title: "Digital Immortality"
+      citation: "Texas A&M Journal of Property Law (2027) (forthcoming)"
+
+    - title: "Engineering Semiotic Democracy"
+      url: "https://ecollections.law.fiu.edu/lawreview/vol21/iss2/9/"
+      citation: "21 FIU L. Rev. 611 (2026)"
+
+    - title: "The New Art Forgers"
+      url: "https://arizonastatelawjournal.org/2026/05/01/katrina-geddes/"
+      citation: "58(1) Arizona State Law Journal 151 (2026)"
+
+    # First page is 33 per the journal PDF's running header ("Vol. 34:33").
+    - title: "Artificial Intelligence and the End of Autonomy"
+      url: "https://community.lawschool.cornell.edu/wp-content/uploads/2025/03/Geddes-final.pdf"
+      citation: "34 Cornell J. L. & Public Policy 33 (2024)"
+
+    - title: "The Death of the Legal Subject"
+      url: "https://scholarship.law.vanderbilt.edu/jetlaw/vol25/iss1/1/"
+      citation: "25 Vand. J. Ent. & Tech. L. 1 (2023)"
+
+    - title: "Ocularcentrism and Deepfakes: Should Seeing Be Believing?"
+      url: "https://ir.lawnet.fordham.edu/iplj/vol31/iss4/3/"
+      citation: "31 Fordham Intell. Prop. Media & Ent. L.J. 1042 (2021)"
+
+    - title: "Meet Your New Overlords: How Digital Platforms Develop and Sustain Technofeudalism"
+      url: "https://journals.library.columbia.edu/index.php/lawandarts/article/view/6127"
+      citation: "43(4) Colum. J.L. & Arts 455 (2020)"
+
+    # First page is 767 per the journal's repository record (vol. 29, iss. 3).
+    - title: "Sovereign Immunity for Rent: How the Commodification of Tribal Sovereign Immunity Reflects the Failures of the U.S. Patent System"
+      url: "https://ir.lawnet.fordham.edu/iplj/vol29/iss3/1/"
+      citation: "29 Fordham Intell. Prop. Media & Ent. L.J. 767 (2019)"
+
+    # Vol. 49, issue 2 is dated 2017 by the journal (it was posted online in 2020).
+    - title: "The Incredible Shrinking Victory: *Eli Lilly v. Canada*, Success, Judicial Reversal, and Continuing Threats from Pharmaceutical ISDS"
+      url: "https://lawecommons.luc.edu/luclj/vol49/iss2/9/"
+      citation: "49 Loy. U. Chi. L. J. 479 (2017) (with Brook Baker)"
+
+    - title: "Corporate Power Unbound: Investor-state Arbitration of IP Monopolies on Medicines—*Eli Lilly v. Canada* and the Trans-Pacific Partnership Agreement"
+      url: "https://digitalcommons.law.uga.edu/jipl/vol23/iss1/2/"
+      citation: "23 J. Intell. Prop. L. 1 (2015) (with Brook Baker)"
+
+# ---------------------------------------------------------------------------
+# Found on SSRN, Crossref and OpenAlex but NOT on the list Kat supplied in
+# December 2026. Kept off the site (hidden: true) until she confirms she
+# wants them; delete the `hidden: true` line of a section to publish it.
+# ---------------------------------------------------------------------------
+
+- heading: Conference proceedings
+  hidden: true
+  items:
+    - title: "The Death of the Legal Subject: How Predictive Algorithms Are (Re)constructing Legal Subjectivity"
+      url: "https://doi.org/10.1145/3531146.3533134"
+      citation: "*Proceedings of the 2022 ACM Conference on Fairness, Accountability, and Transparency (FAccT ’22)* 691 (2022)"
+
+- heading: Amicus briefs
+  hidden: true
+  items:
+    - title: "Brief of Amici Curiae Intellectual Property Scholars in Support of Appellee, *xAI v. Bonta*"
+      url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7192378"
+      citation: "No. 26-1591 (9th Cir. 2026) (with Christopher J. Morten et al.)"
+
+- heading: Working papers
+  hidden: true
+  items:
+    - title: "How Art Became Posthuman: Copyright, AI, and Synthetic Media"
+      url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4865510"
+      citation: "SSRN working paper (2024)"
+
+    - title: "Will You Have Autonomy in the Metaverse?"
+      url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4524680"
+      citation: "SSRN working paper (2023)"
+
+- heading: Other publications
+  hidden: true
+  items:
+    - authors: "Rebecca Katz, Marian Wentworth, Jonathan Quick, Ashley Arabasadi, Emily Harris, Katrina Geddes & Ashish Jha"
+      title: "Enhancing Public–Private Cooperation in Epidemic Preparedness and Response"
+      url: "https://doi.org/10.1002/wmh3.281"
+      citation: "10(4) World Medical & Health Policy 420 (2018)"
+
+    - authors: "Olga Jonas, Rebecca Katz, Shana Yansen, Katrina Geddes & Ashish Jha"
+      title: "Call for Independent Monitoring of Disease Outbreak Preparedness"
+      url: "https://doi.org/10.1136/bmj.k2269"
+      citation: "BMJ 2018;361:k2269 (2018)"
+
+    - authors: "Krista Oehlke, Katrina Perehudoff, Katrina Geddes, Silvia Ruiz Mancera & Arlan Fuller"
+      title: "Access to Medicines and Human Rights"
+      url: "https://hdl.handle.net/11370/c5f61d40-b841-4f4c-bfc2-6e4c83548034"
+      citation: "in *Health and Human Rights Resource Guide* (2017)"

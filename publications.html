@@ -1,0 +1,22 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+
+<h1 class="visually-hidden">Publications</h1>
+
+<p class="intro">Drafts of several of these papers are also posted on <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2455166">SSRN</a>.</p>
+
+<hr>
+
+{% for section in site.data.publications %}
+{%- unless section.hidden %}
+<h2 class="list-heading">{{ section.heading | escape }}:</h2>
+<ul class="pub-list">
+{%- for pub in section.items %}
+{% include publication.html pub=pub %}
+{%- endfor %}
+</ul>
+{%- endunless %}
+{% endfor %}

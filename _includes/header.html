@@ -1,0 +1,17 @@
+<header class="site-header" role="banner">
+  <a class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+
+  <nav class="site-links" aria-label="Elsewhere">
+    {%- for link in site.top_links %}
+    <a href="{{ link.url | escape }}">{{ link.title | escape }}</a>
+    {%- endfor %}
+    {%- if site.email %}
+    <a class="email-link" href="mailto:{{ site.email }}" title="{{ site.email }}" aria-label="Email {{ site.author | escape }}">
+      <svg viewBox="0 0 36 26" width="36" height="26" aria-hidden="true" focusable="false">
+        <rect x="0.75" y="0.75" width="34.5" height="24.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M0.75 0.75 18 14.5 35.25 0.75M0.75 25.25 13.5 11M35.25 25.25 22.5 11" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+    </a>
+    {%- endif %}
+  </nav>
+</header>
