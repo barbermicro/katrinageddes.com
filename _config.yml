@@ -23,10 +23,10 @@ description: >-
 lang: en
 locale: en_US
 
-# Canonical address. GitHub Pages fills in `baseurl` on its own
-# (/katrinageddes.com while the site lives at barbermicro.github.io, empty
-# once the custom domain is attached), so baseurl is deliberately not set.
-url: "https://katrinageddes.com"
+# `url` and `baseurl` are deliberately not set: GitHub Pages fills both in
+# from where the site is actually served (barbermicro.com/katrinageddes.com
+# for now, https://katrinageddes.com once the custom domain is attached), so
+# links, the canonical URL and the sitemap are right in both phases.
 
 theme: minima
 markdown: kramdown
