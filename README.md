@@ -6,7 +6,7 @@ Personal academic website of Katrina Geddes, published with consent.
   [Minima](https://github.com/jekyll/minima) theme (v2.5.1, the version GitHub
   Pages runs). It's restyled in `assets/main.scss` and a few small overrides in
   `_layouts/` and `_includes/` after [chrismorten.com](https://chrismorten.com/):
-  pale-pink background, Helvetica, bold name top-left, small links top-right,
+  warm parchment background (#F5EFDF), Helvetica, bold name top-left, small links top-right,
   section menu on the left, blue italic title links.
 - **Preview address:** https://barbermicro.com/katrinageddes.com/
   (barbermicro.github.io/katrinageddes.com redirects there, because the
