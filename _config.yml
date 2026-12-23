@@ -56,7 +56,8 @@ top_links:
   - title: SSRN
     url: https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2455166
 
-# Shown as an envelope icon at the top right. Delete this line to hide it.
+# Shown as icons at the top right of every page. Delete a line to hide it.
+linkedin: https://www.linkedin.com/in/katgeddes/
 email: geddes.26@osu.edu
 
 exclude:

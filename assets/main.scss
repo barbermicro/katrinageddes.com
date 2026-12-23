@@ -86,7 +86,8 @@ body {
     text-underline-offset: 4px;
   }
 
-  .email-link {
+  .email-link,
+  .linkedin-link {
     display: inline-flex;
 
     svg {
@@ -94,6 +95,10 @@ body {
       width: 36px;
       height: 26px;
     }
+  }
+
+  .linkedin-link svg {
+    width: 26px;
   }
 }
 
@@ -237,6 +242,11 @@ body {
 
     .email-link svg {
       width: 28px;
+      height: 20px;
+    }
+
+    .linkedin-link svg {
+      width: 20px;
       height: 20px;
     }
   }
