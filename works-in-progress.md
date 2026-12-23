@@ -6,7 +6,7 @@ permalink: /works-in-progress/
 
 <h1 class="visually-hidden">Works in Progress</h1>
 
-*[Generative AI’s Public Benefit](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4865510)* (job market paper)
+*[How Art Became Posthuman: Copyright, AI, and Synthetic Media](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4865510)*
 
 *AI’s Attribution Problem*
 
