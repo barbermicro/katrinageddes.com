@@ -2,17 +2,14 @@
 
 Personal academic website of Katrina Geddes, published with consent.
 
+- **Address:** https://katrinageddes.com. `www.katrinageddes.com` and the
+  old preview address (barbermicro.com/katrinageddes.com) both redirect there.
 - **Built with:** Jekyll on GitHub Pages, using the supported
   [Minima](https://github.com/jekyll/minima) theme (v2.5.1, the version GitHub
   Pages runs). It's restyled in `assets/main.scss` and a few small overrides in
   `_layouts/` and `_includes/` after [chrismorten.com](https://chrismorten.com/):
-  warm parchment background (#F5EFDF), Helvetica, bold name top-left, small links top-right,
-  section menu on the left, blue italic title links.
-- **Preview address:** https://barbermicro.com/katrinageddes.com/
-  (barbermicro.github.io/katrinageddes.com redirects there, because the
-  barbermicro user site uses the barbermicro.com domain)
-- **Final address:** https://katrinageddes.com once the domain is moved (see
-  "Connecting katrinageddes.com" below).
+  warm parchment background (#F5EFDF), Helvetica, bold name top-left, small
+  links and icons top-right, section menu on the left, blue italic title links.
 
 The page addresses match the old WordPress site (`/biography/`,
 `/publications/`, `/cv/`), so existing links keep working after the switch.
@@ -28,11 +25,14 @@ shows the site's "page not found" message.
 | Biography | `biography.md` |
 | Teaching | `teaching.html` |
 | CV | replace `assets/Katrina-Geddes-CV.pdf` (keep the file name) |
-| Menus, SSRN / Ohio State links, email icon | `_config.yml` |
+| Menus, SSRN / Ohio State / LinkedIn links, email icon | `_config.yml` |
 | Colours, fonts, layout | `assets/main.scss` |
 
 Commit to `main` (or edit the file on github.com) and GitHub Pages rebuilds the
 site in about a minute. Progress shows under the repository's **Actions** tab.
+
+Leave the `CNAME` file alone. It tells GitHub Pages to serve the site at
+katrinageddes.com, and deleting it takes the custom domain off.
 
 ### Adding a publication
 
@@ -64,38 +64,59 @@ bundle exec jekyll serve
 
 Then open http://localhost:4000.
 
-## Connecting katrinageddes.com
+## The domain and DNS (Cargo)
 
-Do this once the domain is in the GoDaddy account.
+katrinageddes.com is registered through **Cargo** (cargo.site) in Kat's Cargo
+account; the registrar behind Cargo is eNom. It renews automatically every
+**June 29** for about **$17 a year**. Keep the card on that account current:
+if a renewal fails the domain expires, and getting it back later costs a much
+larger "redemption" fee.
 
-1. **Verify the domain with GitHub (prevents takeover).** github.com →
-   profile picture → **Settings** → **Pages** → **Add a domain** → enter
-   `katrinageddes.com`. GitHub shows a TXT record. Add it in GoDaddy (step 2),
-   then click **Verify**.
-2. **GoDaddy DNS.** In **My Products → katrinageddes.com → DNS**, make sure the
-   domain uses GoDaddy's default nameservers. Then delete any old `A` /
-   `CNAME` records for `@` and `www`, and add:
+### DNS records
 
-   | Type  | Name  | Value                   |
-   |-------|-------|-------------------------|
-   | A     | @     | 185.199.108.153         |
-   | A     | @     | 185.199.109.153         |
-   | A     | @     | 185.199.110.153         |
-   | A     | @     | 185.199.111.153         |
-   | AAAA  | @     | 2606:50c0:8000::153     |
-   | AAAA  | @     | 2606:50c0:8001::153     |
-   | AAAA  | @     | 2606:50c0:8002::153     |
-   | AAAA  | @     | 2606:50c0:8003::153     |
-   | CNAME | www   | barbermicro.github.io   |
-   | TXT   | @     | `google-site-verification=ZUBaiaZsbz9Exvs1lnXN1k5ZTyCx63HNVsoHzlU-P5g` (keeps her Google Search Console verification) |
+DNS is managed in Cargo: cargo.site → profile icon → **Account Settings →
+Domain Names** → **···** next to katrinageddes.com → **Edit DNS**. It should
+contain:
 
-   Don't add a wildcard (`*`) record.
-3. **GitHub Pages.** This repository → **Settings → Pages → Custom domain** →
-   `katrinageddes.com` → **Save**. GitHub commits a `CNAME` file to the
-   repository for you. When the DNS check passes (minutes to a few hours),
-   tick **Enforce HTTPS**. The certificate can take up to an hour to be issued.
-4. **Check** https://katrinageddes.com, https://www.katrinageddes.com and
-   http://katrinageddes.com. All three should land on the new site.
+| Type  | Host | Value | Purpose |
+|-------|------|-------|---------|
+| A     | @    | 185.199.108.153 | GitHub Pages |
+| A     | @    | 185.199.109.153 | GitHub Pages |
+| A     | @    | 185.199.110.153 | GitHub Pages |
+| A     | @    | 185.199.111.153 | GitHub Pages |
+| CNAME | www  | barbermicro.github.io | `www` address (GitHub redirects it to the main address) |
+| TXT   | _github-pages-challenge-barbermicro | (GitHub's verification code) | Proves the domain is barbermicro's on GitHub. **Keep it**; GitHub re-checks it. |
+| TXT   | @    | google-site-verification=… | Kat's Google Search Console verification |
 
-No other change is needed: `baseurl` isn't set in `_config.yml`, so GitHub
-Pages serves the site from `/` automatically once the custom domain is on.
+Cargo also publishes its own `cargo-domain=purchased` TXT record, which isn't
+shown in the editor. Leave it alone. Notes on Cargo's DNS:
+
+- Cargo can't add AAAA (IPv6) records, so the site is reached over IPv4 only.
+  That works for every visitor.
+- Every record has a fixed one-hour TTL, so changes can take up to an hour to
+  reach everyone.
+- Don't add a wildcard (`*`) record.
+
+### GitHub settings
+
+- **This repository → Settings → Pages:** source is "Deploy from a branch",
+  `main` / `(root)`. Custom domain is `katrinageddes.com`, and **Enforce
+  HTTPS** should be ticked. GitHub issues and renews the HTTPS certificate
+  itself.
+- **github.com/settings/pages** (the barbermicro account): katrinageddes.com
+  is listed as a verified domain. That stops any other GitHub account from
+  using it.
+- `baseurl` and `url` are deliberately not set in `_config.yml`; GitHub Pages
+  fills them in from the custom domain.
+
+### If something looks wrong
+
+- **"DNS check unsuccessful" in Settings → Pages,** right after a DNS change:
+  GitHub is usually still using a cached copy of the old records. Wait up to
+  an hour, then click **Check again**. Don't remove and re-add the custom
+  domain unless it stays stuck for several hours.
+- **The site shows something else entirely:** check the records in Cargo
+  against the table above.
+- **Moving the domain to another registrar later:** recreate the records
+  above at the new registrar before or as you switch its nameservers. Once
+  the domain leaves Cargo, Cargo's DNS stops serving it.
