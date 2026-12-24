@@ -15,8 +15,9 @@ Personal academic website of Katrina Geddes, published with consent.
   "Connecting katrinageddes.com" below).
 
 The page addresses match the old WordPress site (`/biography/`,
-`/publications/`, `/works-in-progress/`, `/cv/`), so existing links keep
-working after the switch.
+`/publications/`, `/cv/`), so existing links keep working after the switch.
+The old Works in Progress page was retired, so `/works-in-progress/` now
+shows the site's "page not found" message.
 
 ## Editing the site
 
@@ -25,7 +26,7 @@ working after the switch.
 | Publication list | `_data/publications.yml` |
 | Home page text | `index.md` |
 | Biography | `biography.md` |
-| Works in progress | `works-in-progress.md` |
+| Teaching | `teaching.html` |
 | CV | replace `assets/Katrina-Geddes-CV.pdf` (keep the file name) |
 | Menus, SSRN / Ohio State links, email icon | `_config.yml` |
 | Colours, fonts, layout | `assets/main.scss` |

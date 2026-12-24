@@ -9,7 +9,7 @@
 # Everyday edits:
 #   _data/publications.yml           the publication list
 #   index.md, biography.md,
-#   works-in-progress.md             page text
+#   teaching.html                    page text
 #   assets/Katrina-Geddes-CV.pdf     the CV linked from /cv/
 # ---------------------------------------------------------------------------
 
@@ -43,8 +43,6 @@ section_nav:
     url: /biography/
   - title: Publications
     url: /publications/
-  - title: Works in Progress
-    url: /works-in-progress/
   - title: Teaching
     url: /teaching/
   - title: CV
